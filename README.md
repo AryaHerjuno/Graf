@@ -39,15 +39,6 @@ Dataset (Wikidata + DBpedia merge)
 pip install neo4j anthropic pandas matplotlib
 ```
 
-### 3. Konfigurasi
-Edit bagian konfigurasi di notebook:
-```python
-NEO4J_URI      = "bolt://localhost:7687"
-NEO4J_USER     = "neo4j"
-NEO4J_PASSWORD = "password"   # password Neo4j kamu
-ANTHROPIC_KEY  = "sk-ant-..." # API key Claude
-```
-
 ---
 
 ## Cara Menjalankan
